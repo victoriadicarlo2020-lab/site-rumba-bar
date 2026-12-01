@@ -1,5 +1,5 @@
 /* Cato Mídias · Modelo Bar (estilo noturno/industrial) — styles.css
-   Complementa o Tailwind via CDN: só o que as classes utilitárias não resolvem.
+   Complementa o Tailwind (tailwind.css, gerado no projeto): só o que as classes utilitárias não resolvem.
    Mobile-first: tudo foi pensado para 360–430px e só abre em colunas a partir de 640px. */
 :root{--grafite:#16161A;--grafite2:#212126;--ouro:#F2B441;--creme:#F3EDE2;color-scheme:dark}
 *{min-width:0}
@@ -13,7 +13,7 @@ body{overflow-x:clip;-webkit-font-smoothing:antialiased}
    Uma <img> com position:fixed (funciona igual no iPhone, onde background-attachment:fixed falha).
    Sem desfoque; o véu escurece no máximo 35% só para os textos ficarem legíveis.
    Para trocar a foto, mude o src da <img class="fundo-fixo"> no index.html. */
-.fundo-fixo{position:fixed;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:16% 40%;filter:blur(0px);pointer-events:none}
+.fundo-fixo{position:fixed;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:16% 40%;pointer-events:none}
 .fundo-veu{position:fixed;inset:0;z-index:-1;background:rgba(0,0,0,.35);pointer-events:none}
 
 /* cartões translúcidos leves: a fachada aparece por trás e o texto continua legível */
@@ -45,7 +45,6 @@ body{overflow-x:clip;-webkit-font-smoothing:antialiased}
 .menu{scrollbar-width:none}.menu::-webkit-scrollbar{display:none}
 .menu-link{transition:border-color .2s,color .2s}
 .menu-link:hover{border-color:var(--ouro);color:var(--ouro)}
-.texto-solto{text-shadow:0 1px 3px rgba(0,0,0,.9),0 2px 14px rgba(0,0,0,.75)}
 
 /* fotos: brilho enquanto carregam */
 .foto{position:relative;overflow:hidden;background:linear-gradient(115deg,rgba(33,33,38,.6) 30%,rgba(60,60,68,.6) 45%,rgba(33,33,38,.6) 60%);background-size:250% 100%;animation:brilho 2.6s linear infinite}

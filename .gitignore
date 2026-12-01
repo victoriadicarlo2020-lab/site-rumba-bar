@@ -1,0 +1,10 @@
+# Segredos e configurações locais
+.env
+.env.*
+
+# Dependências e builds
+node_modules/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
