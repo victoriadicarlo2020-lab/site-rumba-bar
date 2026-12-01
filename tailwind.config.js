@@ -1,7 +1,7 @@
-/* Configuração do Tailwind do demo Rumba Bar (mesmas cores e fonte que a página usava pela CDN).
+/* Configuração do Tailwind do Rumba Bar (mesmas cores e fonte que a página usava pela CDN).
    O CSS gerado (tailwind.css) fica dentro do projeto: a página não depende mais do cdn.tailwindcss.com.
    Para regenerar tailwind.css depois de mudar classes no index.html (rode na raiz do repositório):
-   npx tailwindcss@3.4.17 -c demo-rumba-bar/tailwind.config.js -i demo-rumba-bar/tailwind.src.css -o demo-rumba-bar/tailwind.css --minify
+   npx tailwindcss@3.4.17 -c tailwind.config.js -i tailwind.src.css -o tailwind.css --minify
    Depois, troque o ?v= do <link> do tailwind.css no index.html para o navegador baixar a versão nova. */
 module.exports = {
   /* relative:true → o caminho abaixo é relativo a esta pasta, de onde quer que o comando seja rodado.
